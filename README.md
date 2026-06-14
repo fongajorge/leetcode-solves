@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Welcome to my personal repository of LeetCode problem solves. This repo serves as a playground for honing my problem-solving skills, optimizing algorithms, and practicing implementation across multiple programming languages.
+Welcome to my personal repository of LeetCode problem solutions. This repo serves as a playground for honing my problem-solving skills, optimizing algorithms, and practicing implementation across multiple programming languages.
 
 ---
 
