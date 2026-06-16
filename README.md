@@ -8,7 +8,7 @@ Welcome to my personal repository of LeetCode problem solves. This repo serves a
 
 The repository is organized by problem number. Each folder represents a single LeetCode problem and contains the problem description along with my implementations.
 
-### Inside Each Problem Folder:
+### Inside Each Problem Folder
 
 * `README.md` – Contains the official description, constraints, and examples of the problem.
 * **Source Files** – The actual code solutions.
